@@ -112,3 +112,7 @@ Built with ❤️ by [Mohan Lal](https://github.com/mhnuk2007)
 
 ## 📄 License
 This project is licensed under the MIT License.
+
+---
+
+**Mohan Lal** · [Portfolio](https://mhnuk2007.tech/) · [LinkedIn](https://www.linkedin.com/in/mhnuk2007/)
